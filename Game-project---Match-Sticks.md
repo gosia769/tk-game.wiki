@@ -26,3 +26,10 @@ There are no external dependencies.
 * Improve the buttons and modal.
 
 ## Instruction
+Depends on the level: 
+* Add 1 stick
+* Add 2 sticks
+* Remove 1 stick
+* Remove 2 sticks
+* Move 1 stick
+* Move 2 sticks
