@@ -1,6 +1,9 @@
 ## Game
 Match stick puzzle
 
+## Dependencies
+There are no external dependencies.
+
 ## Game level
 * For children under 12 -> one modification (add or remove one stick)
 * For people between 12-15 -> move one stick
