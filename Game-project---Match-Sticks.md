@@ -14,6 +14,7 @@ There are no external dependencies.
 * If it takes under 10s the players get 1pt. 
 * If it takes 1 min the player gets 0.3pt. 
 * If it takes between 10s and 60 s -> f(t) = -0.014t + 1.14
+* After one minute -> 0 ptk
 
 ## Planning changes in scenario
 * I want to add the functionality of moving stick (1 or 2). 
@@ -23,3 +24,5 @@ There are no external dependencies.
 ## Planning changes in styling. 
 * Delete unnecesary graphics
 * Improve the buttons and modal.
+
+## Instruction
